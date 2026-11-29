@@ -26,3 +26,34 @@ Collect matched issuer terms, redemption cutoffs and token/reference quotes for 
 ## Holding-structure taxonomy
 
 Before measuring collateral risk, identify the legal position. `docs/HOLDING_STRUCTURES.md` separates direct register entries, DRS, plan holdings, street-name claims, offshore wrappers, broker entitlement tokens, issuer-sponsored tokens and DTC-tokenised entitlements. A shared ticker does not make these claims equivalent. The evidence gate therefore asks about legal rights, transferability, redemption, oracle and liquidation separately.
+
+
+## Analysis pipeline
+
+```text
+instrument identity → legal-claim evidence → time-aligned observations
+        → scenario band → liquidity/redemption discounts → review state
+```
+
+The workbench keeps three questions separate: what legal claim is held, what market move is being modelled, and whether liquidation or redemption can actually complete. A numerical haircut cannot cure missing legal or operational evidence.
+
+## Data contract for a real study
+
+A study should publish or reference instrument identifiers, issuer and wrapper terms, venue and oracle timestamps, time zone, corporate-action adjustments, executable depth, fees, redemption cutoff and completion time, stale-feed rules, exclusions and missing observations. Raw licensed data need not be redistributed, but transformation code and derived non-infringing results should be reproducible.
+
+## Output interpretation
+
+| Output | Meaning | Does not mean |
+|---|---|---|
+| Scenario band | Modelled positive price interval for declared horizons | Statistical confidence without validated assumptions |
+| Composite haircut | Mechanical composition of supplied discounts | Recommended prudential risk weight |
+| Evidence state | Pass, fail or unknown under caller rules | Legal opinion or collateral approval |
+| Walk-forward result | Threshold evaluated without the current observation | Representative performance across instruments or regimes |
+
+## Acceptance gate
+
+Before adding live integrations, one instrument must have a preregistered held-out period and complete provenance for price, depth, redemption and legal-claim inputs. At least three lending-risk practitioners must identify a decision changed by the evidence. Negative and null results remain publishable.
+
+## Contact
+
+Arifa Khan · frontierstack@proton.me
