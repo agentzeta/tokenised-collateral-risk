@@ -56,4 +56,4 @@ Before adding live integrations, one instrument must have a preregistered held-o
 
 ## Contact
 
-Arifa Khan · frontierstack@proton.me
+frontierstack@proton.me
