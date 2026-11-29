@@ -1,0 +1,54 @@
+{
+  "synthetic": true,
+  "band": {
+    "lower": 92.84790363624995,
+    "upper": 109.86785485178466,
+    "observation_hours": 24,
+    "horizon_hours": 66,
+    "period_log_volatility": 0.021780715556598194,
+    "assumption": "IID zero-log-drift scenario; gaps and jumps unmodelled"
+  },
+  "stress_haircut": 0.18908000000000003,
+  "evidence": {
+    "status": "INCOMPLETE",
+    "checks": {
+      "legal_rights": "PASS",
+      "transferability": "PASS",
+      "redemption": "UNKNOWN",
+      "oracle": "PASS",
+      "liquidation": "UNKNOWN"
+    },
+    "not_credit_approval": true
+  },
+  "backtest": {
+    "observations": 4,
+    "breaches": 1,
+    "rows": [
+      {
+        "index": 4,
+        "threshold": 0.03,
+        "observed": 0.02,
+        "breach": false
+      },
+      {
+        "index": 5,
+        "threshold": 0.03,
+        "observed": 0.08,
+        "breach": true
+      },
+      {
+        "index": 6,
+        "threshold": 0.08,
+        "observed": 0.01,
+        "breach": false
+      },
+      {
+        "index": 7,
+        "threshold": 0.08,
+        "observed": 0.04,
+        "breach": false
+      }
+    ],
+    "limitation": "Small samples and dependent observations invalidate nominal confidence claims"
+  }
+}

@@ -1,0 +1,26 @@
+Local execution 29 November 2026. Not a security audit.
+test_fraction_nan_rejected (test_collateral.MoreTests.test_fraction_nan_rejected) ... ok
+test_future_does_not_rewrite_past (test_collateral.MoreTests.test_future_does_not_rewrite_past) ... ok
+test_irregular_csv_rejected (test_collateral.MoreTests.test_irregular_csv_rejected) ... ok
+test_naive_time_rejected (test_collateral.MoreTests.test_naive_time_rejected) ... ok
+test_zero_loss_haircut (test_collateral.MoreTests.test_zero_loss_haircut) ... ok
+test_bad_discount (test_collateral.Tests.test_bad_discount) ... ok
+test_bad_horizon (test_collateral.Tests.test_bad_horizon) ... ok
+test_bad_price (test_collateral.Tests.test_bad_price) ... ok
+test_bad_state (test_collateral.Tests.test_bad_state) ... ok
+test_csv_interval (test_collateral.Tests.test_csv_interval) ... ok
+test_failed (test_collateral.Tests.test_failed) ... ok
+test_flat (test_collateral.Tests.test_flat) ... ok
+test_haircut (test_collateral.Tests.test_haircut) ... ok
+test_horizon (test_collateral.Tests.test_horizon) ... ok
+test_lookahead (test_collateral.Tests.test_lookahead) ... ok
+test_no_current_leak (test_collateral.Tests.test_no_current_leak) ... ok
+test_positive_bounds (test_collateral.Tests.test_positive_bounds) ... ok
+test_ready_not_approval (test_collateral.Tests.test_ready_not_approval) ... ok
+test_short (test_collateral.Tests.test_short) ... ok
+test_unknown (test_collateral.Tests.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.001s
+
+OK
